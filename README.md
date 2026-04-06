@@ -1,7 +1,7 @@
 # Atividade #04: Criação de Site em HTML
 
-**Aluno:** Erick Douglas Silva Campos
-**Tema:** Campeonato Brasileiro de League of Legends (CBLOL) 2026
+- **Aluno:** Erick Douglas Silva Campos
+- **Tema:** Campeonato Brasileiro de League of Legends (CBLOL) 2026
 
 ---
 
@@ -17,16 +17,16 @@ O objetivo deste projeto é criar um site estático abordando um tema de livre e
 
 ## 📋 Requisitos Mínimos do Projeto
 
-- [x] Criar um novo repositório público no GitHub.
-- [x] Inserir o nome completo e a descrição da atividade no arquivo `README.md`.
-- [x] Definir um tema para o site.
-- [x] Respeitar a estrutura básica do HTML.
-- [x] Desenvolver pelo menos 3 páginas `.html`.
-- [x] Nomear os arquivos `.html` sem o uso de espaços ou acentuações.
-- [x] Criar um "menu" de navegação padronizado e presente em todas as páginas, vinculando todo o site.
-- [x] Construir o menu utilizando uma lista não ordenada.
-- [x] Utilizar corretamente elementos de texto como parágrafos, cabeçalhos de sessão e ênfases.
-- [x] Inserir no mínimo 5 imagens, obrigatoriamente armazenadas dentro de uma pasta chamada `images/`.
-- [x] Incorporar um vídeo utilizando a ferramenta de importação do próprio YouTube.
-- [x] Adicionar link externo direcionando para outros sites da internet.
-- [x] Realizar o Deploy do projeto.
+- Criar um novo repositório público no GitHub.
+- Inserir o nome completo e a descrição da atividade no arquivo `README.md`.
+- Definir um tema para o site.
+- Respeitar a estrutura básica do HTML.
+- Desenvolver pelo menos 3 páginas `.html`.
+- Nomear os arquivos `.html` sem o uso de espaços ou acentuações.
+- Criar um "menu" de navegação padronizado e presente em todas as páginas, vinculando todo o site.
+- Construir o menu utilizando uma lista não ordenada.
+- Utilizar corretamente elementos de texto como parágrafos, cabeçalhos de sessão e ênfases.
+- Inserir no mínimo 5 imagens, obrigatoriamente armazenadas dentro de uma pasta chamada `images/`.
+- Incorporar um vídeo utilizando a ferramenta de importação do próprio YouTube.
+- Adicionar link externo direcionando para outros sites da internet.
+- Realizar o Deploy do projeto.
